@@ -1,0 +1,8 @@
+# Compiled output
+bin/
+*.class
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.metadata/
